@@ -20,7 +20,7 @@ For long term use chalk is not recommended on wood hangboards since it easily gr
 
 Since it is biodegradable at the end of the life cycle it can be composted or used for some other environmentally friendly purpose. Resin hangboards are made of the same material that rock climbing holds at climbing gyms are typically made of. 
 
-They allow for unique shapes and features such as pinches. Resin hangboards also feature coarse texturing which increases friction. Chalk is recommended on resin boards because resin contains no pores to absorb sweat and thus will become greasy. Resin will not splinter but is also not biodegradable.
+They allow for unique shapes and features such as pinches. Resin hangboards also feature coarse texturing which increases friction. Chalk is recommended on resin boards because resin contains no pores to absorb sweat and thus will become greasy. Resin will not splinter but is also not biodegradable. Visit [Delongboard](https://www.delongboard.com/) for more details.
 
 ### Desired Grips - Crimp, Open, Pinch, Jam?
 
