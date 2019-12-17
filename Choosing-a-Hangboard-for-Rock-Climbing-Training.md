@@ -28,7 +28,7 @@ Every hangboard has a different variety of hand and finger holds. These range fr
 
 A good idea for a training board is to get one with a variety of grips. Every board has some variety of grips so it is a good idea to buy one with grips that you would like to practice more with. For many people slopers are difficult because they require strong contact strength.
 
-****For grip types there are:
+For grip types there are:
 * Open: your hand is open as if you were grabbing a sloper or jug (a large hold)
 * Crimp: your fingers are curled to help grab the smallest edges
 * Pinch: grab or pinch vertical or near vertical sides to an object, pillar, column, or arete 
@@ -38,42 +38,42 @@ Most hangboards have a variety of open and crimp style grips. Many have pinch gr
 
 ## Top 10 Most Popular Hangboards
 
-****1.	Metolius Training Boards
+1.	Metolius Training Boards
 
 In the United States Metolius is the most popular manufacturer of hangboards.
 
-****2.	Beastmaker Fingerboards
+2.	Beastmaker Fingerboards
 
 Often considered the most challenging and highest quality wood hangboards.
 
-****3.	So iLL Training Boards
+3.	So iLL Training Boards
 
 A wide variety of specialized resin training boards.
 
-****4.	Moon Fingerboard
+4.	Moon Fingerboard
 
 A compact training device with a variety of holds.
 
-****5.	Nicros Training Devices
+5.	Nicros Training Devices
 
 Hangboards designed by Eric Horst, the rock climbing training expert.
 
-****6.	Ice Holdz Training Boards
+6.	Ice Holdz Training Boards
 
 Practice your ice climbing and dry tooling inside with these innovative boards.
 
-****7.	Revolution Training Boards
+7.	Revolution Training Boards
 
 From very simple to quite detailed their range of boards has something for every price range.
 
-****8.	Asana's Hangboards
+8.	Asana's Hangboards
 
 Two resin boards featuring a variety of holds.
 
-****9.	Uprising's Training Products
+9.	Uprising's Training Products
 
 This is a unique take on a training board with adjustable width and rotatable options.
 
-****10.	Entre Prises Hangtime
+10.	Entre Prises Hangtime
 
 A minimalist training board with a focus on small edges and slopers. 
